@@ -6,7 +6,8 @@ import { getCollection } from 'astro:content';
 // Fetch latest podcast episodes from RSS feed
 async function getPodcastEpisodes() {
   try {
-    const rssUrl = 'https://rss.app/feeds/mNatfjGVLfdzGRHK.xml';
+    // Use the podcast host's feed directly so this list stays in sync with new releases.
+    const rssUrl = 'https://rss.buzzsprout.com/2552890.rss';
     const response = await fetch(rssUrl, {
       headers: { 'Accept': 'application/rss+xml, application/xml' }
     });
@@ -65,27 +66,27 @@ async function getPodcastEpisodes() {
     return episodes;
   } catch (error) {
     console.error('Error fetching podcast episodes:', error);
-    // Fallback episodes if RSS fetch fails
+    // Keep the homepage useful if the feed is temporarily unavailable.
     return [
       {
-        title: 'Cybersecurity Risks Every Mid-Market Business Must Take Seriously with Luke Irwin',
-        date: 'MARCH 15, 2026',
-        link: 'https://podcasts.apple.com/us/podcast/cybersecurity-risks-every-mid-market-business-must/id1850329853?i=1000755379963'
+        title: 'Can Your Sales Team Deliver the Growth Your Business Needs? Right now!',
+        date: 'NOVEMBER 27, 2026',
+        link: 'https://salestrajectorypodcast.buzzsprout.com/2552890/episodes'
       },
       {
-        title: 'Breaking the Growth Ceiling: Leadership Lessons from a combined 60+ Years of Experience',
-        date: 'MARCH 4, 2026',
-        link: 'https://podcasts.apple.com/us/podcast/breaking-the-growth-ceiling-leadership-lessons-from/id1850329853?i=1000751809322'
+        title: 'Why Would a Top Salesperson Leave Their Job for You? Learn how to attract more.',
+        date: 'NOVEMBER 5, 2026',
+        link: 'https://salestrajectorypodcast.buzzsprout.com/2552890/episodes'
       },
       {
-        title: 'Building a LinkedIn Strategy That Actually Drives Sales with Kylie Chown',
-        date: 'FEBRUARY 14, 2026',
-        link: 'https://podcasts.apple.com/us/podcast/building-a-linkedin-strategy-that-actually-drives/id1850329853?i=1000749688184'
+        title: 'Your salespeople are busy. But are they actually selling?',
+        date: 'OCTOBER 26, 2026',
+        link: 'https://salestrajectorypodcast.buzzsprout.com/2552890/episodes'
       },
       {
-        title: 'National Apprentice and Trainee Week Australia with Jason Banks from MIGAS',
-        date: 'FEBRUARY 1, 2026',
-        link: 'https://podcasts.apple.com/us/podcast/national-apprentice-and-trainee-week-australia-with/id1850329853?i=1000747597916'
+        title: 'The Hidden Cost if your most experienced salesperson left tomorrow',
+        date: 'OCTOBER 15, 2026',
+        link: 'https://salestrajectorypodcast.buzzsprout.com/2552890/episodes'
       },
     ];
   }
