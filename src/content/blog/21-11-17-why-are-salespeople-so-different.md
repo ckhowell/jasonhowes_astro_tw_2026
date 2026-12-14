@@ -3,6 +3,7 @@ title: "Why Are Salespeople So Different"
 pubDate: 2021-11-17
 author: "Jason Howes"
 category: "Sales People"
+thumbnail: "/images/blog/21-11-17-why-are-salespeople-so-different.webp" # https://unsplash.com/photos/qhfxY3X6JV0
 ---
 
 > Let us help you uncover some critical areas and opportunities. Did you know that two dozen variables can determine the skills, experience, capabilities, sales mindset required for salespeople to succeed?

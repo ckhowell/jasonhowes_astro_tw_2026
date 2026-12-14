@@ -3,6 +3,7 @@ title: "Transforming Sales"
 pubDate: 2024-09-11
 author: "Jason Howes"
 category: "Sales"
+thumbnail: "/images/blog/24-09-11-transforming-sales.webp" # https://unsplash.com/photos/nd83DgVp4Oo
 ---
 
 *Originally published in TimberTrader News, 3rd August 2024*

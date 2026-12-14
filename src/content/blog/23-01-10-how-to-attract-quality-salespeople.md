@@ -3,6 +3,7 @@ title: "How To Attract Quality Salespeople"
 pubDate: 2023-01-10
 author: "Jason Howes"
 category: "Hiring"
+thumbnail: "/images/blog/23-01-10-how-to-attract-quality-salespeople.webp" # https://unsplash.com/photos/iAVTikZXqR0
 ---
 
 ## There are at least three keyways on Google.

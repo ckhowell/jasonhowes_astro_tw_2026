@@ -3,6 +3,7 @@ title: "Sales Challenges For 2023"
 pubDate: 2023-01-15
 author: "Jason Howes"
 category: "Leadership"
+thumbnail: "/images/blog/23-01-15-sales-challenges-for-2023.webp" # https://unsplash.com/photos/zwN1MwCtR5Y
 ---
 
 ## Getting your sales team ready for a challenging year ahead 

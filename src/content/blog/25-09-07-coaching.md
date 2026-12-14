@@ -4,6 +4,7 @@ pubDate: 2025-09-07
 author: "Jason Howes"
 category: "Sales"
 description: "Unlock your team's potential with effective coaching strategies that drive performance and build lasting sales success."
+thumbnail: "/images/blog/25-09-07-coaching.webp" # https://unsplash.com/photos/betmVWGYcLY
 ---
 
 In today’s market, scaling your business isn’t just about hiring more salespeople. It’s about enabling the team you already must perform at their best. That starts with process, structured coaching and the right technology to make both sticks.

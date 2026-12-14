@@ -3,6 +3,7 @@ title: "Sales Effectiveness And Sales Optimism"
 pubDate: 2021-09-19
 author: "Jason Howes"
 category: "Sales"
+thumbnail: "/images/blog/21-09-19-sales-effectiveness-and-sales-optimism.webp" # https://unsplash.com/photos/eZIzlTVgqNU
 ---
 
 Sales effectiveness and sales optimism creates opportunity for improvement in sales. Make sure you maximise Friday afternoons, as most clients don't want to see salespeople anyway.
