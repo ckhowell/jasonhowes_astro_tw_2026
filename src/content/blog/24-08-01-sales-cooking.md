@@ -3,6 +3,7 @@ title: "Sales Cooking"
 pubDate: 2024-08-01
 author: "Jason Howes"
 category: "Sales"
+thumbnail: "/images/blog/24-08-01-sales-cooking.webp" # https://unsplash.com/photos/wD1LRb9OeEo
 ---
 
 ### Building a high-performance sales culture is similar to cooking a delicious meal. If you miss some vital steps, do too much of this, or not enough of that, the meal will fail, leaving a bad taste in your mouth. 

@@ -3,6 +3,7 @@ title: "Selling Value"
 pubDate: 2021-09-21
 author: "Jason Howes"
 category: "Sales"
+thumbnail: "/images/blog/21-09-21-selling-value.webp" # https://unsplash.com/photos/dW6dFBoHUu4
 ---
 
 For many years, a salesperson’s focus has been transactional rather than value driven. While this may have formerly looked like a sure-fire way to win a sale, it was really a fast-track to losing sales volume and an eventual decline in market share. 

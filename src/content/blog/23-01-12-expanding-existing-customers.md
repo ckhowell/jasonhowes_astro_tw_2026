@@ -3,6 +3,7 @@ title: "Expanding Existing Customers"
 pubDate: 2023-01-12
 author: "Jason Howes"
 category: "Account Growth"
+thumbnail: "/images/blog/23-01-12-expanding-existing-customers.webp" # https://unsplash.com/photos/sFydXGrt5OA
 ---
 
 ## How much do you focus on retaining and expanding existing customers vs acquiring new ones? 

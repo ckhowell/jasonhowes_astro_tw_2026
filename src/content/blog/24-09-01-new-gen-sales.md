@@ -3,6 +3,7 @@ title: "New Gen Sales"
 pubDate: 2024-09-01
 author: "Jason Howes"
 category: "Sales"
+thumbnail: "/images/blog/24-09-01-new-gen-sales.webp" # https://unsplash.com/photos/pNGJpcrbfM4
 ---
 
 ### Simply put, there is a significant shortage of sales talent across most industries, and addressing this issue is crucial. Currently, the average tenure of a salesperson is only 17 months, indicating a concerning trend of decreasing retention rates each year.

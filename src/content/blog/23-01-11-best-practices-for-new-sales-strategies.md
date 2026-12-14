@@ -3,6 +3,7 @@ title: "Best Practices For New Sales Strategies"
 pubDate: 2023-01-11
 author: "Jason Howes"
 category: "Best Practices"
+thumbnail: "/images/blog/23-01-11-best-practices-for-new-sales-strategies.webp" # https://unsplash.com/photos/ECGv8s2IPG0
 ---
 
 ## Have you hired a new salesperson recently? Or are you implementing a new product segment or growth strategy? 

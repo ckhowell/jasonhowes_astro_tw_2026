@@ -3,6 +3,7 @@ title: "Is Your Pipeline Full Of The Right Prospects"
 pubDate: 2021-10-10
 author: "Jason Howes"
 category: "Selling"
+thumbnail: "/images/blog/21-10-10-is-your-pipeline-full-of-the-right-prospects.webp" # https://unsplash.com/photos/L4gN0aeaPY4
 ---
 
 > Self-limiting beliefs in salespeople can sabotage sales success; they are the hidden roadblocks many of us don't even know exist. A top 3 self-limiting belief from OMG stats that affects 80% of salespeople is... "prospects that think it over will eventually buy from me". ↓💣

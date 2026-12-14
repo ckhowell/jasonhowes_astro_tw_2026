@@ -3,6 +3,7 @@ title: "Motivating Salesteams"
 pubDate: 2023-01-14
 author: "Jason Howes"
 category: "Leadership"
+thumbnail: "/images/blog/23-01-14-motivating-salesteams.webp" # https://unsplash.com/photos/VQJXJ4IaU_o
 ---
 
 ## As a leader, have you ever wondered why some salespeople chase incentives harder than others? 

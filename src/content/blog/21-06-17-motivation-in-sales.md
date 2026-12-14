@@ -3,6 +3,7 @@ title: "Motivation In Sales"
 pubDate: 2021-06-17
 author: "Jason Howes"
 category: "Success"
+thumbnail: "/images/blog/21-06-17-motivation-in-sales.webp" # https://unsplash.com/photos/mRMQwK513hY
 ---
 
 ### We can help you uncover areas that may be holding your team back from being successful.

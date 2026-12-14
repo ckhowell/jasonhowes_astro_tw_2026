@@ -3,6 +3,7 @@ title: "Onboarding"
 pubDate: 2023-03-15
 author: "Jason Howes"
 category: "Recruitment"
+thumbnail: "/images/blog/23-03-15-onboarding.webp" # https://unsplash.com/photos/B3UFXwcVbc4
 ---
 
 ### Let’s face the fact that hiring a quality sales professional is hard work; it takes a lot of time and investment, so you must onboard well if they don’t tick all your boxes. Maybe they were the best candidate at the time, and you needed to fill the seat urgently.

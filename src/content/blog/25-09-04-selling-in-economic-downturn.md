@@ -4,6 +4,7 @@ pubDate: 2025-09-04
 author: "Jason Howes"
 category: "Sales"
 description: "Navigate economic challenges with proven strategies to maintain sales momentum and protect your business during market downturns."
+thumbnail: "/images/blog/25-09-04-selling-in-economic-downturn.webp" # https://unsplash.com/photos/jvOnvXynXkY
 ---
 
 #### A Four-Step Guide to Get Your Sales Team Firing

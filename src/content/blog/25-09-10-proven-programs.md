@@ -4,6 +4,7 @@ pubDate: 2025-09-10
 author: "Jason Howes"
 category: "Sales"
 description: "Transform your sales training into measurable revenue growth with proven programs designed to win those dream accounts you've always wanted."
+thumbnail: "/images/blog/25-09-10-proven-programs.webp" # https://unsplash.com/photos/c9FQyqIECds
 ---
 
 ### Turning training into revenue.

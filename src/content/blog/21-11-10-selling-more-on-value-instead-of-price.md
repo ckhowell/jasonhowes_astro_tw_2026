@@ -3,6 +3,7 @@ title: "Selling More On Value Instead Of Price"
 pubDate: 2021-11-10
 author: "Jason Howes"
 category: "Selling"
+thumbnail: "/images/blog/21-11-10-selling-more-on-value-instead-of-price.webp" # https://unsplash.com/photos/KaeaUITiWnc
 ---
 
 > A salesperson can tend to discount too quickly if that's their way of purchasing. As a sales professional, you need to consider that every individual has a different spending mentality, not mirror how "YOU BUY" with how "YOU SELL".

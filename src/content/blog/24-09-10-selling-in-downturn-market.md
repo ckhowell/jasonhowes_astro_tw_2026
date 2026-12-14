@@ -3,6 +3,7 @@ title: "Selling In Downturn Market"
 pubDate: 2024-09-10
 author: "Jason Howes"
 category: "Sales"
+thumbnail: "/images/blog/24-09-10-selling-in-downturn-market.webp" # https://unsplash.com/photos/JKjBsuKpatU
 ---
 
 #### A four-step guide to get your sales team firing. **By Jason Howes**

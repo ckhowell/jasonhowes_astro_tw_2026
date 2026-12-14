@@ -3,6 +3,7 @@ title: "Sales Talent Shortage"
 pubDate: 2025-09-01
 author: "Jason Howes"
 category: "Sales"
+thumbnail: "/images/blog/25-09-01-sales-talent-shortage.webp" # https://unsplash.com/photos/_dJCBtdUu74
 ---
 
 #### A Blueprint for CEOs and Business Owners
