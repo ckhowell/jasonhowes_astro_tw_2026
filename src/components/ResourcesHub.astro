@@ -154,15 +154,15 @@ const blogPosts = (await getCollection('blog'))
                   </div>
                 </div>
 
-                <!-- Playback Controls - Enhanced -->
-                <div class="flex items-center justify-center gap-6">
-                  <button class=" text-lg hover:text-brand-100 transition-colors">
+                <!-- Playback Controls - Enhanced (decorative only: hidden from screen readers and keyboard) -->
+                <div class="flex items-center justify-center gap-6" aria-hidden="true">
+                  <button type="button" tabindex="-1" class=" text-lg hover:text-brand-100 transition-colors">
                     <i class="bx bx-rewind"></i>
                   </button>
-                  <button class="w-12 h-12 bg-gradient-to-br from-brand-500 to-brand-600 rounded-full flex items-center justify-center shadow-lg border border-brand-400/50 hover:shadow-brand-400/25 transition-all">
+                  <button type="button" tabindex="-1" class="w-12 h-12 bg-gradient-to-br from-brand-500 to-brand-600 rounded-full flex items-center justify-center shadow-lg border border-brand-400/50 hover:shadow-brand-400/25 transition-all">
                     <i class="bx bx-play text-2xl text-brand-100"></i>
                   </button>
-                  <button class="text-lg hover:text-brand-100 transition-colors">
+                  <button type="button" tabindex="-1" class="text-lg hover:text-brand-100 transition-colors">
                     <i class="bx bx-fast-forward"></i>
                   </button>
                 </div>

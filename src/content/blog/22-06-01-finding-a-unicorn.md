@@ -6,7 +6,7 @@ category: "Success"
 thumbnail: "/images/blog/22-06-01-finding-a-unicorn.webp" # https://unsplash.com/photos/KTYjVDmN4A4
 ---
 
-# Most sales and business leaders are frustrated with how difficult it is to hire a quality sales professional right now, let alone find an actual sales unicorn.
+## Most sales and business leaders are frustrated with how difficult it is to hire a quality sales professional right now, let alone find an actual sales unicorn.
 
 I can confess that we've hired a handful in the last few years, but most have come from outside of the required industry where you're not even looking and still need some professional onboarding assistance.
 
