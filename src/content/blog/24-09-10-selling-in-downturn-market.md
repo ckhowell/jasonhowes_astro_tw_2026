@@ -8,7 +8,7 @@ thumbnail: "/images/blog/24-09-10-selling-in-downturn-market.webp" # https://uns
 
 #### A four-step guide to get your sales team firing. **By Jason Howes**
 
-# THE ACCIDENTAL SALESPERSON
+## THE ACCIDENTAL SALESPERSON
 
 For most of us, the path to a career in sales is less of a conscious choice and more of a “lucky accident.” It’s a field often populated by individuals with industry experience, and many don’t have formal qualifications. Recruitment is often driven by a “gut feel” or the necessity of filling a role quickly rather than a careful selection process.
 

@@ -60,6 +60,7 @@ const testimonials = [
         {testimonials.map((_, index) => (
           <button
             type="button"
+            role="tab"
             class={`testimonial-dot size-2.5 rounded-full transition-all duration-300 ${index === 0 ? 'bg-brand-400 dark:bg-brand-400 scale-110' : 'bg-brand-400 dark:bg-brand-600 hover:bg-brand-600 dark:hover:bg-brand-400'}`}
             data-testimonial-dot
             data-index={index}

@@ -1,0 +1,13 @@
+# Internal test and reference pages: ask search engines not to index them.
+/index-claude
+  X-Robots-Tag: noindex
+/index-claude/*
+  X-Robots-Tag: noindex
+/book-layout
+  X-Robots-Tag: noindex
+/book-layout/*
+  X-Robots-Tag: noindex
+/style-guide
+  X-Robots-Tag: noindex
+/style-guide/*
+  X-Robots-Tag: noindex

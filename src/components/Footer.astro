@@ -230,7 +230,7 @@
         </p>
 
         <p class="mt-4 text-sm text-brand-500 dark:text-brand-500 sm:order-first sm:mt-0" id="copyright-year">
-          &copy; 2025 Jason Howes
+          &copy; {new Date().getFullYear()} Jason Howes
         </p>
       </div>
     </div>
@@ -238,7 +238,8 @@
 </footer>
 
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
+  // Keep the year current between deploys; astro:page-load also runs after view transitions.
+  document.addEventListener('astro:page-load', function() {
     const copyrightElement = document.getElementById('copyright-year');
     if (copyrightElement) {
       const currentYear = new Date().getFullYear();
