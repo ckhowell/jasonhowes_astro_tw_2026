@@ -7,11 +7,21 @@ type Params = Record<string, string | number | undefined>;
 declare global {
   interface Window {
     gtag?: (...args: unknown[]) => void;
+    fbq?: (...args: unknown[]) => void;
   }
 }
 
+// GA4 event name -> Meta Pixel standard event.
+const metaEvents: Record<string, string> = {
+  generate_lead: 'Lead',
+  contact_click: 'Contact',
+  booking_click: 'Schedule',
+};
+
 function send(eventName: string, params: Params = {}) {
   window.gtag?.('event', eventName, { ...params, page_path: location.pathname });
+  const meta = metaEvents[eventName];
+  if (meta) window.fbq?.('track', meta, { content_name: params.form_name ?? params.method ?? params.platform });
 }
 
 // Outbound destinations we care about, matched against the link's hostname and path.
@@ -75,6 +85,8 @@ const successPages: Record<string, { event: string; form: string }> = {
 };
 
 function onPageLoad() {
+  // Meta Pixel page view, sent here so view-transition navigations are counted too.
+  window.fbq?.('track', 'PageView');
   const page = successPages[location.pathname.replace(/\/$/, '')];
   if (page) send(page.event, { form_name: page.form });
 }
