@@ -67,15 +67,16 @@ function onClick(e: MouseEvent) {
 }
 
 // Netlify Forms redirect to these pages only after a successful submission,
-// so a page view here is a reliable "lead" signal.
-const successPages: Record<string, string> = {
-  '/contact-success': 'contact',
-  '/resources-success': 'resource-download',
+// so a page view here is a reliable signal. Only the contact form counts as a lead;
+// free resource requests get their own event (same name as on the Arrow site).
+const successPages: Record<string, { event: string; form: string }> = {
+  '/contact-success': { event: 'generate_lead', form: 'contact' },
+  '/resources-success': { event: 'resource_request', form: 'resource-download' },
 };
 
 function onPageLoad() {
-  const form = successPages[location.pathname.replace(/\/$/, '')];
-  if (form) send('generate_lead', { form_name: form });
+  const page = successPages[location.pathname.replace(/\/$/, '')];
+  if (page) send(page.event, { form_name: page.form });
 }
 
 let initialised = false;
