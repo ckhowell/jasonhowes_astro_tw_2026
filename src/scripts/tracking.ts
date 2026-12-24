@@ -19,7 +19,7 @@ const destinations: Array<{ test: (url: URL) => boolean; event: string; platform
   { test: (u) => /(^|\.)amazon\.|(^|\.)amzn\./.test(u.hostname), event: 'book_purchase_click', platform: 'Amazon' },
   { test: (u) => u.hostname === 'books.apple.com', event: 'audiobook_click', platform: 'Apple Books' },
   { test: (u) => u.hostname === 'play.google.com' && u.pathname.includes('/audiobooks/'), event: 'audiobook_click', platform: 'Google Play Books' },
-  { test: (u) => u.hostname === 'open.spotify.com' && u.pathname.includes('05NnijAV3nuaJsUfo6wZFN'), event: 'audiobook_click', platform: 'Spotify' },
+  { test: (u) => u.hostname === 'open.spotify.com' && u.pathname.startsWith('/audiobook/'), event: 'audiobook_click', platform: 'Spotify' },
   { test: (u) => u.hostname === 'podcasts.apple.com', event: 'podcast_click', platform: 'Apple Podcasts' },
   { test: (u) => u.hostname === 'open.spotify.com', event: 'podcast_click', platform: 'Spotify' },
   { test: (u) => u.hostname.endsWith('buzzsprout.com'), event: 'podcast_click', platform: 'Buzzsprout' },
