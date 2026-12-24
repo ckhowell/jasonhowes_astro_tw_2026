@@ -16,12 +16,18 @@
     <meta property="og:title" content="Crystal Ball Recruiting | Jason Howes - The Sales Hiring Playbook" />
     <meta property="og:description" content="The sales hiring playbook for global leaders. Learn how to attract, recruit, and retain the top 20% of sales professionals with a proven methodology." />
     <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6KTY18J9KM"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', 'G-XXXXXXXXXX');
+      gtag('config', 'G-6KTY18J9KM');
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[download]');
+        if (!a) return;
+        var name = decodeURIComponent(a.getAttribute('href').split('/').pop());
+        gtag('event', 'download', { file_name: name, file_extension: 'pdf', page_path: location.pathname });
+      }, true);
     </script>
 
     <!-- Google Font -->
