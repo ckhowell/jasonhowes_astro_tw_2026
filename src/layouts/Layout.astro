@@ -213,39 +213,10 @@ const keywords = "sales recruitment Australia, sales DNA assessment, hire salesp
 
     <slot />
 
-    <!-- Defer non-critical scripts -->
+    <!-- Event tracking (GA4): downloads, book, audiobook, podcast, booking, contact and lead events -->
     <script>
-      // Lazy load analytics after page is interactive
-      if ('requestIdleCallback' in window) {
-        requestIdleCallback(() => {
-          // Add your analytics script here when ready
-          // Example: loadGoogleAnalytics('G-XXXXXXXXXX');
-        });
-      }
-
-      // Track download events in Google Analytics
-      function trackDownload(resourceName, resourceType = 'PDF') {
-        if (typeof gtag !== 'undefined') {
-          gtag('event', 'download', {
-            event_category: 'engagement',
-            event_label: resourceName,
-            content_type: resourceType,
-            file_name: resourceName
-          });
-        }
-      }
-
-      // Auto-track downloads on links with download attribute
-      document.addEventListener('click', (e) => {
-        const downloadLink = e.target.closest('a[download]');
-        if (downloadLink) {
-          const fileName = downloadLink.getAttribute('download') || 
-                          downloadLink.href.split('/').pop() || 
-                          'Unknown';
-          const resourceType = fileName.split('.').pop()?.toUpperCase() || 'PDF';
-          trackDownload(fileName, resourceType);
-        }
-      });
+      import { initTracking } from '../scripts/tracking';
+      initTracking();
     </script>
 
     <!-- Page loader script -->
