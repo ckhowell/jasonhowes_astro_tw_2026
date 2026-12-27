@@ -66,27 +66,7 @@ const isSuccess = url.searchParams.get('success') === 'true';
             "Jason Howes website enquiry". The Design tab there holds the matching CSS. The script at the
             end of this page sets the colours; resizing and tracking are in src/scripts/tracking.ts.
           */}
-          <div data-membrain-form class="space-y-6">
-            <div>
-              <label for="heard-from" class="block text-sm font-medium text-brand-700 dark:text-brand-300 mb-2">
-                How did you hear about us? <span class="font-normal">(optional)</span>
-              </label>
-              <select
-                id="heard-from"
-                name="heard_from"
-                class="input-glass"
-              >
-                <option value="">Select one</option>
-                <option value="google">Google search</option>
-                <option value="linkedin">LinkedIn</option>
-                <option value="facebook-instagram">Facebook or Instagram</option>
-                <option value="amazon-book">Amazon or the book</option>
-                <option value="podcast">Podcast</option>
-                <option value="referral">Referral</option>
-                <option value="ai-assistant">AI assistant such as ChatGPT</option>
-                <option value="other">Other</option>
-              </select>
-            </div>
+          <div data-membrain-form>
             <iframe
               title="Enquiry form"
               data-form-url="https://arrowexec.membrain.com/Form/975c96ec-d375-4167-9627-50da3ac68994"
