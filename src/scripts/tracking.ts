@@ -2,6 +2,8 @@
 // The GA4 tag itself (G-6KTY18J9KM) is loaded in Layout.astro; this file only sends events.
 // Listeners are attached once to `document`, so they keep working across Astro view transitions.
 
+import { rememberSource } from './lead-source';
+
 type Params = Record<string, string | number | undefined>;
 
 declare global {
@@ -91,6 +93,7 @@ let initialised = false;
 export function initTracking() {
   if (initialised) return;
   initialised = true;
+  rememberSource();
   document.addEventListener('click', onClick, { capture: true });
   window.addEventListener('message', onMembrainMessage);
   // Fires on the first load and after every view-transition navigation.
