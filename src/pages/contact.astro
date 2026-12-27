@@ -156,6 +156,8 @@ const isSuccess = url.searchParams.get('success') === 'true';
 </Layout>
 
 <script>
+  import { leadSourceFields, leadSourceReady } from '../scripts/lead-source';
+
   const contextMap: Record<string, { heading: string; subtext: string }> = {
     assessment: {
       heading: "Let's get your assessment started",
@@ -213,9 +215,9 @@ const isSuccess = url.searchParams.get('success') === 'true';
     let touched = false;
     const load = () => {
       loadedDark = isDark();
-      frame.src = `${frame.dataset.formUrl}?${new URLSearchParams({ Embedded: 'true', ...themes[loadedDark ? 'dark' : 'light'] })}`;
+      frame.src = `${frame.dataset.formUrl}?${new URLSearchParams({ Embedded: 'true', ...themes[loadedDark ? 'dark' : 'light'], ...leadSourceFields() })}`;
     };
-    load();
+    leadSourceReady().then(load);
 
     // Focus moving into the frame means the visitor may have started typing.
     window.addEventListener('blur', () => {
