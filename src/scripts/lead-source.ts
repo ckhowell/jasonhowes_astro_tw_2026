@@ -3,11 +3,11 @@
 
 // IDs of the hidden contact fields in Membrain. Keep these the same as membrain_source_fields on the Arrow site.
 const fields: Record<string, string> = {
-  source: '',
-  medium: '',
-  campaign: '',
-  landing_page: '',
-  analytics_id: '',
+  source: 'd5e8e4f2-fc91-43fb-b895-117e24374fa9',
+  medium: '618bfd05-f6ff-4b16-8c70-21d13713b9e8',
+  campaign: '8038db75-985f-442b-87e5-c4a9d711b60d',
+  landing_page: '9eb5cb36-8578-4fba-92a8-da2ae0342167',
+  analytics_id: '26c10731-e9f8-4a7c-b2ff-732a7477ca8e',
 };
 
 const enabled = Object.values(fields).some(Boolean);
