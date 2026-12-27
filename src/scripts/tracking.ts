@@ -66,7 +66,7 @@ function onClick(e: MouseEvent) {
   }
 }
 
-// Netlify Forms redirect to these pages only after a successful submission,
+// The forms redirect to these pages only after a successful submission,
 // so a page view here is a reliable signal. Only the contact form counts as a lead;
 // free resource requests get their own event (same name as on the Arrow site).
 const successPages: Record<string, { event: string; form: string }> = {
@@ -74,29 +74,17 @@ const successPages: Record<string, { event: string; form: string }> = {
   '/resources-success': { event: 'resource_request', form: 'resource-download' },
 };
 
-// Remember the contact form's "How did you hear about us?" answer so the lead event
-// on the success page can carry it.
-function onSubmit(e: SubmitEvent) {
-  const form = e.target as HTMLFormElement | null;
-  if (form?.getAttribute('name') !== 'contact') return;
-  const heard = (form.elements.namedItem('heard_from') as HTMLSelectElement | null)?.value;
-  try {
-    if (heard) sessionStorage.setItem('heard_from', heard);
-    else sessionStorage.removeItem('heard_from');
-  } catch {}
+// The contact form is a Membrain iframe, which reports its height so the page can fit it.
+function onMembrainMessage(e: MessageEvent) {
+  if (e.origin !== 'https://arrowexec.membrain.com' || !e.data) return;
+  const frame = document.querySelector<HTMLIFrameElement>('[data-membrain-form] iframe');
+  if (!frame || frame.contentWindow !== e.source) return;
+  if (e.data.command === 'FormSize' && e.data.height > 0) frame.style.height = `${e.data.height}px`;
 }
 
 function onPageLoad() {
   const page = successPages[location.pathname.replace(/\/$/, '')];
-  if (!page) return;
-  let heard: string | undefined;
-  if (page.form === 'contact') {
-    try {
-      heard = sessionStorage.getItem('heard_from') || undefined;
-      sessionStorage.removeItem('heard_from');
-    } catch {}
-  }
-  send(page.event, { form_name: page.form, heard_from: heard });
+  if (page) send(page.event, { form_name: page.form });
 }
 
 let initialised = false;
@@ -104,7 +92,7 @@ export function initTracking() {
   if (initialised) return;
   initialised = true;
   document.addEventListener('click', onClick, { capture: true });
-  document.addEventListener('submit', onSubmit, { capture: true });
+  window.addEventListener('message', onMembrainMessage);
   // Fires on the first load and after every view-transition navigation.
   document.addEventListener('astro:page-load', onPageLoad);
 }
