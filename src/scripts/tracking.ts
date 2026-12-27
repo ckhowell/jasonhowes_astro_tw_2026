@@ -82,7 +82,7 @@ function onMembrainMessage(e: MessageEvent) {
   const box = document.querySelector('[data-membrain-form]');
   const frame = box?.querySelector('iframe');
   if (!box || !frame || frame.contentWindow !== e.source) return;
-  if (e.data.command === 'FormSize' && e.data.height > 0) frame.style.height = `${e.data.height + 32}px`;
+  if (e.data.command === 'FormSize' && e.data.height > 0) frame.style.height = `${e.data.height}px`;
   if (e.data.command === 'FormSubmitted') {
     const heard = box.querySelector<HTMLSelectElement>('select[name="heard_from"]')?.value;
     try {

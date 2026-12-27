@@ -63,7 +63,8 @@ const isSuccess = url.searchParams.get('success') === 'true';
           {/*
             Hosted by Membrain so each enquiry creates a prospect for Jason. Fields, notifications and
             the /contact-success redirect are set in Membrain: System Setup > Membrain Forms >
-            "Jason Howes website enquiry". Resizing and tracking are in src/scripts/tracking.ts.
+            "Jason Howes website enquiry". The Design tab there holds the matching CSS. The script at the
+            end of this page sets the colours; resizing and tracking are in src/scripts/tracking.ts.
           */}
           <div data-membrain-form class="space-y-6">
             <div>
@@ -88,9 +89,8 @@ const isSuccess = url.searchParams.get('success') === 'true';
             </div>
             <iframe
               title="Enquiry form"
-              src="https://arrowexec.membrain.com/Form/975c96ec-d375-4167-9627-50da3ac68994?Embedded=true&BackgroundColor=rgb(255%2C255%2C255)"
-              class="w-full rounded-2xl bg-white p-4"
-              style="border: 0; height: 860px;"
+              data-form-url="https://arrowexec.membrain.com/Form/975c96ec-d375-4167-9627-50da3ac68994"
+              style="border: 0; height: 860px; width: calc(100% + 8px); max-width: none; margin-inline: -4px;"
             ></iframe>
           </div>
             </>
@@ -219,5 +219,32 @@ const isSuccess = url.searchParams.get('success') === 'true';
     const subtext = document.getElementById('contact-subtext');
     if (heading) heading.textContent = ctx.heading;
     if (subtext) subtext.textContent = ctx.subtext;
+  }
+
+  // Membrain takes its text, button and field colours from the URL, so load the form to suit the theme.
+  const frame = document.querySelector<HTMLIFrameElement>('[data-membrain-form] iframe');
+  if (frame) {
+    const themes = {
+      light: { TextColor: 'rgb(36,74,120)', LinkColor: 'rgb(58,120,188)', BackgroundColor: 'rgb(255,255,255)' },
+      dark: { TextColor: 'rgb(138,180,224)', LinkColor: 'rgb(213,225,241)', BackgroundColor: 'rgb(14,28,43)' },
+    };
+    const isDark = () => document.documentElement.classList.contains('dark');
+    let loadedDark = isDark();
+    let touched = false;
+    const load = () => {
+      loadedDark = isDark();
+      frame.src = `${frame.dataset.formUrl}?${new URLSearchParams({ Embedded: 'true', ...themes[loadedDark ? 'dark' : 'light'] })}`;
+    };
+    load();
+
+    // Focus moving into the frame means the visitor may have started typing.
+    window.addEventListener('blur', () => {
+      if (document.activeElement === frame) touched = true;
+    });
+    new MutationObserver(() => {
+      if (isDark() !== loadedDark && !touched) load();
+      // Reloading would clear a part-written enquiry, so keep it readable on its original background.
+      else frame.style.backgroundColor = isDark() === loadedDark ? '' : loadedDark ? '#0a1520' : '#dee7f4';
+    }).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
   }
 </script>
