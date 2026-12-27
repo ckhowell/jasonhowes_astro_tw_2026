@@ -21,7 +21,8 @@ const keywords = "sales recruitment Australia, sales DNA assessment, hire salesp
     <meta charset="UTF-8" />
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-6KTY18J9KM"></script>
-    <script>
+    {/* is:inline keeps gtag global, which src/scripts/tracking.ts needs to send events. */}
+    <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
