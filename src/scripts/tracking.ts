@@ -74,16 +74,22 @@ const successPages: Record<string, { event: string; form: string }> = {
   '/resources-success': { event: 'resource_request', form: 'resource-download' },
 };
 
-// Remember the contact form's "How did you hear about us?" answer so the lead event
-// on the success page can carry it.
-function onSubmit(e: SubmitEvent) {
-  const form = e.target as HTMLFormElement | null;
-  if (form?.getAttribute('name') !== 'contact') return;
-  const heard = (form.elements.namedItem('heard_from') as HTMLSelectElement | null)?.value;
-  try {
-    if (heard) sessionStorage.setItem('heard_from', heard);
-    else sessionStorage.removeItem('heard_from');
-  } catch {}
+// The contact form is a Membrain iframe, which reports its height and each accepted enquiry.
+// Remember the "How did you hear about us?" answer so the lead event on the success page
+// (opened by Membrain just after this message) can carry it.
+function onMembrainMessage(e: MessageEvent) {
+  if (e.origin !== 'https://arrowexec.membrain.com' || !e.data) return;
+  const box = document.querySelector('[data-membrain-form]');
+  const frame = box?.querySelector('iframe');
+  if (!box || !frame || frame.contentWindow !== e.source) return;
+  if (e.data.command === 'FormSize' && e.data.height > 0) frame.style.height = `${e.data.height + 32}px`;
+  if (e.data.command === 'FormSubmitted') {
+    const heard = box.querySelector<HTMLSelectElement>('select[name="heard_from"]')?.value;
+    try {
+      if (heard) sessionStorage.setItem('heard_from', heard);
+      else sessionStorage.removeItem('heard_from');
+    } catch {}
+  }
 }
 
 function onPageLoad() {
@@ -104,7 +110,7 @@ export function initTracking() {
   if (initialised) return;
   initialised = true;
   document.addEventListener('click', onClick, { capture: true });
-  document.addEventListener('submit', onSubmit, { capture: true });
+  window.addEventListener('message', onMembrainMessage);
   // Fires on the first load and after every view-transition navigation.
   document.addEventListener('astro:page-load', onPageLoad);
 }
